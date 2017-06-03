@@ -1,4 +1,4 @@
-Welcome to the the-Milky-Way wiki!
+# 远航联盟资料中心
 
 ## 人事部
 
