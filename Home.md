@@ -17,7 +17,7 @@
 ## 资料室
 
 [远航联盟第一次全体会议·纪要](https://github.com/cogwriters/the-Milky-Way/wiki/Plenary-Meeting-01)
-
+[远航联盟第一次全体会议·纪要](https://github.com/cogwriters/the-Milky-Way/wiki/Plenary-Meeting-02)
 
 
 ## CHANGELOG
